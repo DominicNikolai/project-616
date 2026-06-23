@@ -51,9 +51,7 @@ const galleryImages = [
   const createTween = () => {
     const galleryElement = document.querySelector('#gallery-8');
     const galleryItems = galleryElement.querySelectorAll('.gallery__item');
-
     if (flipCtx) flipCtx.revert();
-
     galleryElement.classList.remove('gallery--final');
 
     flipCtx = gsap.context(() => {
