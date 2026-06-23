@@ -46,11 +46,8 @@ const galleryImages = [
   import { ScrollTrigger } from 'gsap/ScrollTrigger';
   import { Flip } from 'gsap/Flip';
   import 'gsap/EasePack';
-
   gsap.registerPlugin(ScrollTrigger, Flip);
-
   let flipCtx;
-
   const createTween = () => {
     const galleryElement = document.querySelector('#gallery-8');
     const galleryItems = galleryElement.querySelectorAll('.gallery__item');
